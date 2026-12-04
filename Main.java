@@ -1,6 +1,6 @@
-/** Step 5: Open a TCP Port */
+/** Step 6: Build the Connection Handler */
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Step 5 done");
+        System.out.println("Step 6 done");
     }
 }
