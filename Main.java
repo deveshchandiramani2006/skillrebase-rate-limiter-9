@@ -1,6 +1,6 @@
-/** Step 7: Define the Rate Limiter Contract */
+/** Step 8: Build the Rate Limiter */
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Step 7 done");
+        System.out.println("Step 8 done");
     }
 }
