@@ -1,6 +1,6 @@
-/** Step 3: Define the Wire Types */
+/** Step 4: Validate Config at Startup */
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Step 3 done");
+        System.out.println("Step 4 done");
     }
 }
